@@ -46,3 +46,6 @@ map("n", "<Tab>", ":BufferNext<CR>", { desc = "Move to next tab", noremap = true
 map("n", "<S-Tab>", ":BufferPrevious<CR>", { desc = "Move to previous tab", noremap = true })
 map("n", "<leader>x", ":BufferClose<CR>", { desc = "Buffer close", noremap = true })
 map("n", "<A-p>", ":BufferPin<CR>", { desc = "Pin buffer", noremap = true })
+
+--comment out whats highlighted in visual maplocalleader
+map("v", "<leader>c", "gc", { desc = "Comment selection", remap = true })
